@@ -1,0 +1,8 @@
+../Core/Src/eeprom.c:23:10:EE_Init	17
+../Core/Src/eeprom.c:86:26:EE_Format	5
+../Core/Src/eeprom.c:111:17:EE_FindValidPage	7
+../Core/Src/eeprom.c:129:17:EE_VerifyPageFullyErased	3
+../Core/Src/eeprom.c:138:10:EE_ReadVariable	6
+../Core/Src/eeprom.c:158:10:EE_WriteVariable	2
+../Core/Src/eeprom.c:170:17:EE_VerifyPageFullWriteVariable	6
+../Core/Src/eeprom.c:187:17:EE_PageTransfer	9

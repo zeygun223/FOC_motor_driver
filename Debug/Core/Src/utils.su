@@ -1,0 +1,2 @@
+../Core/Src/utils.c:12:9:map	24	static
+../Core/Src/utils.c:30:6:delay_ms_soft	24	static,ignoring_inline_asm
